@@ -1,0 +1,47 @@
+
+.GLDCKE {
+    /* While this is just a basic website using classes makes everything a lot cleaner, and less of a headache for me so I will be using them. */
+    width: 200px;
+    padding: 40px;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+
+body {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aquamarine;
+    color: purple;
+}
+
+.MainTxt {
+    border: 10px double black; 
+    height: 175px; 
+    width: 400px;
+    margin: auto;
+}
+
+.Passage {
+    color: red;
+}
+
+.Take {
+    color: blue;
+}
+
+#Accept {
+    color: blueviolet;
+    width: 200px;
+    text-align: center;
+    margin-top: 250px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 10px double black;
+    display: inherit;
+}
+
+.gold {
+    color: goldenrod;
+    text-decoration: none;
+}

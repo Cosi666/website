@@ -1,0 +1,82 @@
+.body {
+    align-items: center;
+}
+
+.FTXT {
+    overflow-x: scroll;
+}
+
+.headings {
+    border: 10px double black;
+    width: 600px;
+    margin: auto;
+    margin-top: 20px;
+    text-align: center;
+    background-image: linear-gradient(to bottom, rgb(0, 0, 91), rgb(178, 1, 178), rgb(112, 0, 0));
+    overflow-y: auto; 
+    height: 230px;
+    background-clip: content-box;
+    overflow-x: auto;
+} 
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+.title {
+   color: black;
+}
+
+.Subtext {
+    color: white;
+}
+
+.box {
+    border: 20px double black;
+    width: 800px;
+    margin: auto;
+    height: 850px;
+    display: flex;
+    position: relative;
+    overflow-y: auto;
+    background-image: linear-gradient(to bottom, rgb(255, 255, 255), rgb(75, 75, 75), rgb(0, 0, 0));
+    background-clip: content-box;
+    overflow-x: scroll;
+}
+
+.boxlac {
+    border: 20px double black;
+    width: 800px;
+    margin: auto;
+    height: 850px;
+    display: flex;
+    position: relative;
+    overflow-y: auto;
+    background-image: linear-gradient(to bottom, rgb(0, 0, 0), rgb(75, 75, 75), rgb(255, 255, 255));
+    background-clip: content-box;
+    text-align: center;
+}
+
+.boxt {
+    border: 20px double black;
+    width: 800px;
+    margin: auto;
+    height: 850px;
+    display: flex;
+    position: relative;
+    overflow-y: auto;
+    background-image: radial-gradient( rgb(255, 255, 255), rgb(75, 75, 75), rgb(0, 0, 0)) ;
+    background-clip: content-box;
+}
+
+.boxlay {
+    border: 20px double black;
+    width: 800px;
+    margin: auto;
+    height: 850px;
+    display: flex;
+    position: relative;
+    overflow-y: auto;
+    background-image: url("Assets/Bloo.png");
+    background-clip: content-box;
+}
